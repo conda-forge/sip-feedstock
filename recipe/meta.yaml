@@ -1,5 +1,5 @@
 {% set name = "sip" %}
-{% set version = "6.17.4" %}
+{% set version = "6.17.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a184c7d01adc6de0bccb50278b604e1ad45c22a6c0493f2b516d8e847e6732a9
+  sha256: e42d39775fd05784131ddf25d90da4aa327088ee7a202320337926357baa3753
 
 build:
   number: 0

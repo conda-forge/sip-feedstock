@@ -97,7 +97,7 @@ jobs:
           - CONFIG: osx_arm64_python3.11.____cpython
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -108,7 +108,7 @@ jobs:
           - CONFIG: osx_arm64_python3.12.____cpython
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -119,7 +119,7 @@ jobs:
           - CONFIG: osx_arm64_python3.13.____cp313
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -130,7 +130,7 @@ jobs:
           - CONFIG: osx_arm64_python3.14.____cp314
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -141,7 +141,7 @@ jobs:
           - CONFIG: osx_arm64_python3.14.____cp314t
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -152,7 +152,7 @@ jobs:
           - CONFIG: osx_arm64_python3.15.____cp315
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
