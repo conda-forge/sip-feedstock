@@ -1,0 +1,28 @@
+From ff175a9c549841719e2a3d11af159e2f5a55e2f1 Mon Sep 17 00:00:00 2001
+From: Tobias Fischer <info@tobiasfischer.info>
+Date: Thu, 31 Dec 2026 06:22:54 +1000
+Subject: [PATCH] Fix absolute paths in RECORD on Windows
+
+The file name was normalised but sys.prefix wasn't, so they never matched.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+---
+ sipbuild/distinfo/distinfo.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/sipbuild/distinfo/distinfo.py b/sipbuild/distinfo/distinfo.py
+index 2e67f090..62e96fd7 100644
+--- a/sipbuild/distinfo/distinfo.py
++++ b/sipbuild/distinfo/distinfo.py
+@@ -176,7 +176,7 @@ Tag: {}
+ 
+                 if norm_fn.startswith(real_distinfo_path):
+                     fn_name = fn[len(real_distinfo_path) + 1:].replace('\\', '/')
+-                elif norm_fn.startswith(prefix_dir + sys.prefix):
++                elif norm_fn.startswith(os.path.normcase(prefix_dir + sys.prefix)):
+                     fn_name = os.path.relpath(
+                             fn, real_distinfo_path).replace('\\', '/')
+                 else:
+-- 
+2.53.0
+

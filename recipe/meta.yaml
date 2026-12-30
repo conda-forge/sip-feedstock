@@ -8,9 +8,12 @@ package:
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: e42d39775fd05784131ddf25d90da4aa327088ee7a202320337926357baa3753
+  patches:
+    # https://github.com/Python-SIP/sip/pull/129
+    - 0001-Fix-absolute-paths-in-RECORD-on-Windows.patch
 
 build:
-  number: 0
+  number: 1
   skip: true  # [py<38]
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation  # [win]
   run_exports:
